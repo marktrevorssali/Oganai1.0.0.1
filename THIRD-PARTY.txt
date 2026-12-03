@@ -1,0 +1,3 @@
+Oganai source and icon: created for this package. No third-party application libraries or font files are bundled.
+The Windows build can download Eclipse Temurin OpenJDK 21 from the official Adoptium API. OpenJDK is distributed under GPLv2 with the Classpath Exception, with additional component notices. The JDK and jpackage-generated runtime include their own license and legal notice files. See https://adoptium.net/ and https://openjdk.org/legal/gplv2+ce.html.
+WiX Toolset is optional and installed separately by the user; see https://github.com/wixtoolset/wix3.

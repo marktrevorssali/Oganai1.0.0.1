@@ -1,0 +1,23 @@
+PASS  categories and default settings
+PASS  scan is read-only; blocks protected paths and external paths
+PASS  symlink and directory redirect skipped
+PASS  exact duplicates, keeper selection, selective apply, restart and restore
+PASS  full hash catches equal size and matching beginning/end
+PASS  keeper modified after preview blocks removal
+PASS  category collision, selective move, undo collision
+PASS  late destination collision refuses overwrite
+PASS  stale source with same size/time is refused
+PASS  custom protection blocks destination and scan
+PASS  permanent erasure requires confirmation; no retention by default
+PASS  automatic tidying moves only top-level files, never quarantines
+PASS  concurrent session lock
+PASS  unissued or stale plans are refused
+PASS  interrupted move journal recovered on startup
+PASS  bulk restore all across batches, with collision and persistent journal
+PASS  bulk restore skips blocked entries and continues; selected only
+
+17 tests passed.
+PASS UI: selection, search, sorting, bulk restore confirmation, restored files, empty state
+
+PASS  Precompiled JAR CLI help
+Host: Linux, OpenJDK 21, Xvfb. All nine Java source files checked for unchanged executable tokens. Windows-specific packaging and filesystem behavior not reverified.
